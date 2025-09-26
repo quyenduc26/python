@@ -38,3 +38,19 @@ class BinaryTree:
             return self._search_recursive(node.left, value)
         else:
             return self._search_recursive(node.right, value)
+
+
+def main():
+    tree = BinaryTree()
+    values_to_insert = [1,2,3,4,5,6,7,8,9,10]
+    
+    for value in values_to_insert:
+        tree.insert(value)
+    
+    search_values = [5, 11]
+    for value in search_values:
+        found = tree.search(value)
+        print(f"Value {value} found in tree: {found}")
+        
+if __name__ == "__main__":
+    main()
